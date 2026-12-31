@@ -1,102 +1,284 @@
 <!DOCTYPE html>
-<html lang="ur">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090909">
-<title>Happy New Year 2027 | Jamshed Digital</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome Princess Zaini 👑</title>
+
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap');
-:root{--gold:#d6ad60;--gold2:#f8e2a8;--bg:#080808;--panel:#14120e;--muted:#b9ad96}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#3b2b12 0,#100e0a 38%,#070707 75%);color:#fff;font-family:'DM Sans',sans-serif;min-height:100vh}button,input{font:inherit}button{cursor:pointer}.hidden{display:none!important}
-#lock{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 50% 25%,#3a2a12,#090909 65%);text-align:center}.lock-card{width:min(430px,100%);padding:34px 25px;border:1px solid #b58b45;border-radius:25px;background:linear-gradient(145deg,#19150f,#090909);box-shadow:0 25px 90px #000,0 0 35px #d6ad6020}.lock-icon{font-size:48px;color:var(--gold2);margin-bottom:8px}.eyebrow{letter-spacing:4px;color:var(--gold);font-size:11px;font-weight:800}.lock-card h1{font:700 32px 'Playfair Display';margin:12px 0 5px}.lock-card p{color:var(--muted);font-size:13px}.pin{width:100%;margin:20px 0 12px;padding:16px;border-radius:12px;border:1px solid #765a2c;background:#080808;color:#fff;text-align:center;letter-spacing:8px;font-size:22px;outline:none}.gold-btn{border:0;border-radius:12px;padding:14px 22px;color:#171006;font-weight:800;background:linear-gradient(110deg,#a87932,#f8e2a8,#c18d3b);box-shadow:0 8px 25px #d6ad6030}.gold-btn:active{transform:scale(.98)}#lockError{min-height:20px;color:#ff9999;font-size:12px}
-header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:13px max(5%,calc((100% - 1100px)/2));background:#080808d9;backdrop-filter:blur(14px);border-bottom:1px solid #d6ad6030}.brand{font-weight:800;letter-spacing:1px;color:var(--gold2)}.controls{display:flex;gap:8px}.mini{background:#19150f;color:var(--gold2);border:1px solid #72572e;border-radius:30px;padding:9px 13px;font-size:12px}
-main{max-width:1050px;margin:auto;padding:0 18px 70px}.hero{min-height:680px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}.hero:before,.hero:after{content:'✦';position:absolute;color:#d6ad6044;font-size:95px;animation:float 5s ease-in-out infinite}.hero:before{left:4%;top:18%}.hero:after{right:5%;bottom:18%;animation-delay:1.5s}@keyframes float{50%{transform:translateY(-18px) rotate(25deg)}}.hero-kicker{color:var(--gold2);letter-spacing:5px;font-size:12px;font-weight:700}.year{font:800 clamp(95px,22vw,220px)/.95 'Playfair Display';letter-spacing:-8px;margin:22px 0;background:linear-gradient(#fff4c9 5%,#d6ad60 48%,#80551d 95%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 25px #d6ad6050)}.hero h2{font:700 clamp(25px,5vw,43px) 'Playfair Display';margin:0}.hero p{color:#c9bda6;max-width:580px;line-height:1.8}.actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:20px}.outline-btn{border:1px solid var(--gold);color:var(--gold2);background:#17130d;border-radius:12px;padding:13px 20px;font-weight:700}
-.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:min(600px,100%);margin:35px auto 0}.timebox{padding:15px 5px;border:1px solid #8b682f66;border-radius:14px;background:#17130dcc}.timebox strong{display:block;font-size:clamp(23px,5vw,35px);color:var(--gold2)}.timebox span{font-size:10px;color:#b9ad96;letter-spacing:1px}
-section{margin:35px 0;padding:clamp(22px,5vw,42px);border:1px solid #9b773d55;border-radius:22px;background:linear-gradient(145deg,#17140fdd,#0c0b09ee);box-shadow:0 18px 50px #0005}.section-tag{text-align:center;color:var(--gold);font-size:11px;letter-spacing:4px;font-weight:800}.section-title{text-align:center;font:700 clamp(25px,4vw,36px) 'Playfair Display';margin:10px 0 25px;color:var(--gold2)}.dua{font-family:'Noto Nastaliq Urdu',serif;text-align:center;font-size:clamp(19px,3.6vw,26px);line-height:2.4;color:#f5e7c9;direction:rtl}.translation{color:#c9bda6;text-align:center;line-height:1.9;font-size:14px;margin:18px auto 0;max-width:720px}.dua-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}.dua-card{border:1px solid #72572e66;border-radius:15px;padding:18px;background:#0c0b09}.dua-card h3{color:var(--gold2);margin:0 0 8px;font-size:16px}.dua-card p{font-family:'Noto Nastaliq Urdu',serif;direction:rtl;line-height:2.2;color:#e8dcc5;margin:0}.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.feature{padding:18px;border-radius:14px;background:#0c0b09;border:1px solid #765a2c55}.feature b{display:block;color:var(--gold2);margin:7px 0}.feature span{font-size:13px;color:#b9ad96;line-height:1.6}.emoji{font-size:25px}.wish-form{display:flex;gap:10px;max-width:600px;margin:auto;flex-wrap:wrap}.wish-form input{flex:1;min-width:180px;padding:14px;border-radius:10px;background:#080808;border:1px solid #765a2c;color:white}.wish-output{margin:18px auto 0;text-align:center;line-height:1.8;color:var(--gold2);font-size:18px;min-height:28px}.quote{text-align:center;font:italic 22px 'Playfair Display';color:#f0dfb8;line-height:1.7}.game-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}.game-card{padding:18px;border:1px solid #765a2c66;border-radius:15px;background:#0b0a08;text-align:center}.game-card h3{color:var(--gold2);margin:8px 0}.game-card p{color:#b9ad96;font-size:13px;line-height:1.6}.game-result{min-height:24px;color:var(--gold2);font-weight:700;margin-top:12px}.game-btn{margin:5px;border:1px solid #a77d3c;background:#1a150d;color:#f8e2a8;border-radius:10px;padding:10px 14px}.game-btn:disabled{opacity:.45;cursor:not-allowed}.memory-board{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;max-width:250px;margin:12px auto}.memory-tile{height:48px;border-radius:9px;border:1px solid #a77d3c;background:#21190e;color:#f8e2a8;font-size:20px}.letter{direction:rtl;text-align:right;font-family:'Noto Nastaliq Urdu',serif;font-size:19px;line-height:2.5;color:#f1e4c9}.letter-sign{color:var(--gold2);font-weight:600}.footer{text-align:center;color:#857b69;font-size:12px;padding:25px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#f0d49a;color:#171006;padding:12px 18px;border-radius:30px;font-weight:700;z-index:30;box-shadow:0 8px 30px #0008}
-canvas#fireworks{position:fixed;inset:0;pointer-events:none;z-index:2}
-@media(max-width:560px){.hero{min-height:590px}.year{letter-spacing:-4px}.hero:before,.hero:after{font-size:55px}.countdown{gap:6px}.timebox{padding:12px 2px}header{padding:12px 14px}.brand{font-size:12px}}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at center, #4b1235 0%, #210b20 55%, #080609 100%);
+  color: #fff;
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+.flowers {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 85px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  font-size: 43px;
+  z-index: 1;
+  pointer-events: none;
+  filter: drop-shadow(0 0 10px #ff7ab8);
+}
+
+.left { left: 3px; }
+.right { right: 3px; }
+
+.flowers span {
+  animation: flowerFloat 3s ease-in-out infinite alternate;
+}
+
+.flowers span:nth-child(even) {
+  animation-delay: 1s;
+}
+
+@keyframes flowerFloat {
+  from { transform: rotate(-12deg) scale(.9); }
+  to { transform: rotate(12deg) scale(1.12); }
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  width: min(90%, 650px);
+  margin: auto;
+  padding: 35px 12px 45px;
+}
+
+.top {
+  color: #ffe5a6;
+  font-size: 17px;
+  letter-spacing: 4px;
+  margin: 15px 0;
+}
+
+h1 {
+  color: #ffd77c;
+  font-size: clamp(34px, 9vw, 58px);
+  text-shadow: 0 0 15px #e7a83d, 0 0 35px #ff4e9b;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #ffd3e5;
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+.throne-area {
+  position: relative;
+  margin: 20px auto;
+  width: min(100%, 390px);
+  padding: 20px 12px;
+}
+
+.throne {
+  position: relative;
+  padding: 25px 12px 0;
+  background: linear-gradient(135deg, #7c3d0a, #e8b64e, #75400c);
+  border: 5px solid #ffdf8a;
+  border-radius: 45% 45% 15px 15px;
+  box-shadow: 0 0 25px #ffb73d, inset 0 0 20px #fff0a0;
+}
+
+.crown {
+  font-size: 58px;
+  margin-bottom: -5px;
+  filter: drop-shadow(0 0 8px gold);
+}
+
+.throne-name {
+  background: linear-gradient(90deg, #4b0d30, #9b245b, #4b0d30);
+  border: 3px solid #ffe4a0;
+  border-radius: 12px;
+  padding: 14px 5px;
+  color: #ffe8a9;
+  font-size: clamp(29px, 8vw, 43px);
+  letter-spacing: 5px;
+  font-weight: bold;
+  text-shadow: 0 0 12px gold;
+}
+
+.princess {
+  font-size: 100px;
+  margin: 5px auto -5px;
+  filter: drop-shadow(0 0 12px #ffb3d4);
+}
+
+.throne-base {
+  height: 22px;
+  background: linear-gradient(90deg, #6d3108, #ffdc80, #6d3108);
+  border: 3px solid #ffedaa;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 8px 18px #000;
+}
+
+.message {
+  color: #ffe3ed;
+  line-height: 1.8;
+  font-size: 18px;
+  margin: 25px auto;
+  max-width: 500px;
+}
+
+.heart {
+  font-size: 32px;
+  animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.25); }
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin: 25px auto;
+}
+
+button {
+  width: min(90%, 300px);
+  padding: 15px;
+  border: 2px solid #ffe4a1;
+  border-radius: 35px;
+  background: linear-gradient(120deg, #a52b60, #ed8aaf);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ff83b8;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+.gold {
+  background: linear-gradient(120deg, #79500d, #e5b84e);
+  color: #2b1600;
+}
+
+footer {
+  color: #d9a9bf;
+  font-size: 13px;
+  margin-top: 30px;
+}
+
+.petal {
+  position: fixed;
+  top: -30px;
+  z-index: 3;
+  pointer-events: none;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(500deg);
+  }
+}
+
+@media(max-width: 450px) {
+  .flowers { width: 43px; font-size: 27px; }
+  .container { width: 88%; }
+  .message { font-size: 16px; }
+}
 </style>
 </head>
+
 <body>
-<div id="lock">
- <div class="lock-card">
-  <div class="lock-icon">✦</div><div class="eyebrow">PRIVATE CELEBRATION</div>
-  <h1>Welcome to 2027</h1><p>Sign in to unlock your private celebration</p>
-  <input id="username" class="pin" type="text" autocomplete="username" placeholder="Username" aria-label="Username" style="letter-spacing:1px;font-size:16px">
-  <input id="pass" class="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="current-password" placeholder="Password" aria-label="Password">
-  <button class="gold-btn" style="width:100%" onclick="unlock()">LOGIN &amp; UNLOCK</button>
-  <div id="lockError"></div><small style="color:#746a58">A little celebration, just for you ✨</small>
- </div>
+
+<div class="flowers left">
+  <span>🌹</span><span>🌺</span><span>🌸</span>
+  <span>💐</span><span>🌷</span><span>🌹</span>
 </div>
-<canvas id="fireworks"></canvas>
-<div id="app" class="hidden">
-<header><div class="brand">✦ JDS · NEW YEAR 2027</div><div class="controls"><button class="mini" id="musicBtn" onclick="toggleMusic()">♫ Music: OFF</button><button class="mini" onclick="lockAgain()">🔒 Lock</button></div></header>
-<main>
- <section id="games"><div class="section-tag">PLAY BEFORE THE CELEBRATION</div><h2 class="section-title">🎮 New Year Mini Games</h2><p class="translation">پہلے اپنی قسمت اور یادداشت آزمائیں، پھر 2027 کی خوشیوں میں شامل ہوں!</p><div class="game-grid">
-  <div class="game-card"><div class="emoji">🌟</div><h3>Catch the Golden Star</h3><p>10 سیکنڈ میں جتنے ستارے پکڑ سکیں پکڑیں۔</p><div style="color:#f8e2a8;font-weight:800" id="starScore">Score: 0</div><button class="gold-btn" id="starButton" onclick="startStarGame()">Start Game</button><div class="game-result" id="starResult"></div></div>
-  <div class="game-card"><div class="emoji">🧠</div><h3>Memory Match</h3><p>ایک جیسے دو نشان تلاش کریں۔</p><div class="memory-board" id="memoryBoard"></div><button class="game-btn" onclick="newMemoryGame()">Restart</button><div class="game-result" id="memoryResult"></div></div>
-  <div class="game-card"><div class="emoji">🔢</div><h3>Guess the Number</h3><p>1 سے 20 کے درمیان نمبر سوچا گیا ہے، اندازہ لگائیں۔</p><input id="guessInput" type="number" min="1" max="20" placeholder="1–20" style="width:100%;padding:11px;background:#080808;color:white;border:1px solid #765a2c;border-radius:9px"><button class="game-btn" onclick="guessNumber()">Check</button><button class="game-btn" onclick="resetGuess()">New Number</button><div class="game-result" id="guessResult"></div></div>
- </div></section>
- <div class="hero">
-  <div class="hero-kicker">A NEW CHAPTER • A NEW BEGINNING</div>
-  <div class="year">2027</div>
-  <h2>Happy New Year</h2>
-  <p>May this new year bring endless blessings, beautiful moments, peace in your heart and success in every step.</p>
-  <div class="actions"><button class="gold-btn" onclick="document.getElementById('duas').scrollIntoView({behavior:'smooth'})">Read New Year Dua</button><button class="outline-btn" onclick="shareWish()">Share Greeting ↗</button></div>
-  <div class="countdown">
-   <div class="timebox"><strong id="days">00</strong><span>DAYS</span></div><div class="timebox"><strong id="hours">00</strong><span>HOURS</span></div><div class="timebox"><strong id="mins">00</strong><span>MINUTES</span></div><div class="timebox"><strong id="secs">00</strong><span>SECONDS</span></div>
+
+<div class="flowers right">
+  <span>🌸</span><span>🌺</span><span>🌹</span>
+  <span>🌷</span><span>💝</span><span>🌸</span>
+</div>
+
+<main class="container">
+
+  <div class="top">✨ A ROYAL WELCOME ✨</div>
+
+  <h1>Welcome Princess</h1>
+  <div class="subtitle">🌹 A beautiful world made with love 🌹</div>
+
+  <div class="throne-area">
+
+    <div class="throne">
+      <div class="crown">👑</div>
+
+      <div class="throne-name">
+        ZAINI
+      </div>
+
+      <div class="princess">👸</div>
+    </div>
+
+    <div class="throne-base"></div>
+
   </div>
- </div>
- <section id="duas"><div class="section-tag">A PRAYER FOR THE YEAR AHEAD</div><h2 class="section-title">نئے سال کی خوبصورت دعا</h2>
-  <div class="dua">یا اللہ! آنے والے سال کو ہمارے لیے خیر، برکت، رحمت، صحت، عافیت اور کامیابی کا ذریعہ بنا۔ ہمارے گناہوں کو معاف فرما، ہماری جائز دعاؤں کو قبول فرما، ہمارے والدین پر رحم فرما اور ہمیں ہر مشکل سے محفوظ رکھ۔ آمین۔</div>
-  <p class="translation">اے اللہ! ہمارے دلوں کو سکون، گھروں کو خوشیوں، رزق کو برکت اور زندگی کو نیکیوں سے بھر دے۔ ہمیں ایسا سال عطا فرما جس میں تیری رضا ہمارے ہر کام کا مقصد ہو۔ آمین یا رب العالمین۔</p>
- </section>
- <section><div class="section-tag">PRAY FOR WHAT MATTERS</div><h2 class="section-title">دل سے نکلی دعائیں</h2><div class="dua-grid">
-  <div class="dua-card"><h3>🤲 والدین کے لیے</h3><p>یا اللہ! ہمارے والدین کو صحت، لمبی عمر، سکون اور اپنی رحمت عطا فرما۔ آمین۔</p></div>
-  <div class="dua-card"><h3>🌿 رزق و برکت</h3><p>یا رزاق! ہمارے رزق میں حلال برکت عطا فرما اور ہمیں کسی کا محتاج نہ کر۔ آمین۔</p></div>
-  <div class="dua-card"><h3>💛 صحت و عافیت</h3><p>یا اللہ! ہمیں اور ہمارے پیاروں کو صحت، عافیت اور ہر بیماری و پریشانی سے حفاظت عطا فرما۔</p></div>
-  <div class="dua-card"><h3>✨ کامیابی</h3><p>یا اللہ! ہمارے نیک ارادوں میں آسانی، محنت میں کامیابی اور ہر قدم پر رہنمائی عطا فرما۔</p></div>
-  <div class="dua-card"><h3>🕊️ مغفرت</h3><p>یا غفور! ہماری خطاؤں کو معاف فرما، ہمارے دلوں کو پاک کر اور ہمیں سیدھے راستے پر چلا۔</p></div>
-  <div class="dua-card"><h3>🏡 گھر والوں کے لیے</h3><p>یا اللہ! ہمارے گھروں میں محبت، اتفاق، امن اور خوشیوں کو ہمیشہ قائم رکھ۔ آمین۔</p></div>
- </div></section>
- <section><div class="section-tag">MAKE IT PERSONAL</div><h2 class="section-title">اپنے نام سے مبارکباد بنائیں</h2><div class="wish-form"><input id="personName" maxlength="45" placeholder="اپنا نام لکھیں"><button class="gold-btn" onclick="makeWish()">Create Greeting</button></div><div class="wish-output" id="wishOutput"></div><div class="actions"><button class="outline-btn" onclick="copyWish()">Copy Greeting</button><button class="outline-btn" onclick="shareWish()">Share on WhatsApp</button></div></section>
- <section><div class="section-tag">A LITTLE MORE MAGIC</div><h2 class="section-title">Celebration Features</h2><div class="feature-grid">
-  <div class="feature"><div class="emoji">🎆</div><b>Golden Fireworks</b><span>Animated celebration lights across your screen.</span></div>
-  <div class="feature"><div class="emoji">🎵</div><b>Celebration Music</b><span>Original browser-generated melody. Tap music to start.</span></div>
-  <div class="feature"><div class="emoji">⏳</div><b>Live Countdown</b><span>Countdown to the start of 2027.</span></div>
-  <div class="feature"><div class="emoji">💌</div><b>Personal Greeting</b><span>Create and share a greeting with your name.</span></div>
-  <div class="feature"><div class="emoji">🤲</div><b>Dua Collection</b><span>Prayers for family, health, success and blessings.</span></div>
-  <div class="feature"><div class="emoji">🔐</div><b>Passcode Screen</b><span>Private entry screen with a lock button.</span></div>
- </div></section>
- <section><div class="section-tag">A THOUGHT TO CARRY FORWARD</div><div class="quote">“May your faith be stronger, your heart be lighter, and your days be filled with gratitude.”</div><p class="translation">ہر نیا دن اللہ کی طرف سے ایک نئی امید ہے۔ شکر، صبر اور دعا کو کبھی نہ چھوڑیں۔</p></section>
- <section id="letter"><div class="section-tag">A PERSONAL NEW YEAR MESSAGE</div><h2 class="section-title">💌 ایک خاص خط — زینی کے نام</h2>
-  <div class="letter"><p>پیارے زینی،</p><p>السلام علیکم! نیا سال 2027 تمہارے لیے نئی امیدوں، خوبصورت لمحوں اور کامیابیوں کا پیغام لے کر آئے۔ میری دل سے دعا ہے کہ تمہاری زندگی کا ہر آنے والا دن پہلے سے بہتر ہو، تمہارے چہرے پر مسکراہٹ رہے اور تمہارے دل کو ہمیشہ سکون نصیب ہو۔</p><p>یا اللہ! زینی کو صحت و عافیت، خوشیاں، عزت، حلال اور کشادہ رزق، نیک لوگوں کی صحبت اور ہر جائز مقصد میں کامیابی عطا فرما۔ اس کی پریشانیاں دور فرما، مشکلات آسان کر، اس کے والدین اور گھر والوں کو سلامت رکھ، اور اسے دنیا و آخرت کی بھلائیاں نصیب فرما۔ آمین یا رب العالمین۔</p><p>اور <span class="letter-sign">Meri moto jeeeee</span> کے لیے بھی دل سے دعا ہے کہ اللہ پاک انہیں ہمیشہ خوش و آباد رکھے، صحت، سلامتی، عزت، سکون اور بے شمار برکتیں عطا فرمائے۔ ان کی ہر جائز خواہش پوری ہو، ہر مشکل آسان ہو، اور ان کے نصیب میں بہترین خوشیاں اور کامیابیاں لکھ دے۔ آمین۔</p><p>اللہ کرے 2027 ہم سب کے لیے محبت، معافی، رحمت اور خیر کا سال ہو۔ اپنے رب سے امید رکھنا اور دعا کبھی نہ چھوڑنا۔</p><p class="letter-sign">نیک تمناؤں اور دعاؤں کے ساتھ،<br>Happy New Year 2027! ✨</p></div>
- </section>
- <div class="footer">Made with ♥ by <b style="color:#d6ad60">Jamshed Digital Solutions</b><br>Wishing you and your loved ones a blessed 2027.</div>
+
+  <div class="heart">💝 🫶 💗</div>
+
+  <div class="message">
+    Welcome to your royal kingdom, Princess Zaini! 👑
+    <br>
+    Aap ke liye ye chhoti si duniya
+    flowers, khushiyon aur mohabbat se sajayi gayi hai.
+    <br>
+    May your life always shine like a beautiful star. 🌟
+  </div>
+
+  <div class="buttons">
+    <button onclick="location.href='countdown.html'">
+      🎆 Next — New Year Countdown
+    </button>
+
+    <button class="gold" onclick="location.href='chapkli.html'">
+      🦎 Funny Chapkli World
+    </button>
+  </div>
+
+  <footer>
+    Made with love 💝 | Happy New Year 2027
+  </footer>
+
 </main>
-</div>
+
 <script>
-const USERNAME='Meri moto jeeeee';
-const PASSWORD='20082026';
-function unlock(){const u=document.getElementById('username').value.trim();const p=document.getElementById('pass').value;if(u===USERNAME && p===PASSWORD){document.getElementById('lock').classList.add('hidden');document.getElementById('app').classList.remove('hidden');startFireworks();}else{document.getElementById('lockError').textContent='Incorrect username or password. Please try again.';document.getElementById('pass').value='';}}
-document.getElementById('pass').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
-function lockAgain(){document.getElementById('app').classList.add('hidden');document.getElementById('lock').classList.remove('hidden');document.getElementById('pass').value='';document.getElementById('username').value='';stopFireworks();}
-let audioCtx=null,oscillators=[],musicOn=false,melodyTimer=null;
-function toggleMusic(){if(musicOn){stopMusic();return;}try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();audioCtx.resume();musicOn=true;document.getElementById('musicBtn').textContent='♫ Music: ON';const notes=[392,493.88,587.33,783.99,659.25,587.33,493.88,392];let i=0;function play(){if(!musicOn)return;const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=notes[i++%notes.length];g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.055,audioCtx.currentTime+.04);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.48);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.5);setTimeout(play,420)}play();}catch(e){alert('Audio is not available in this browser.');}}
-function stopMusic(){musicOn=false;clearTimeout(melodyTimer);document.getElementById('musicBtn').textContent='♫ Music: OFF';}
-let starTimer=null,starCount=0;function startStarGame(){clearInterval(starTimer);starCount=0;let left=10;const b=document.getElementById('starButton');b.textContent='🌟 Catch!';document.getElementById('starScore').textContent='Score: 0';document.getElementById('starResult').textContent='10 seconds — tap quickly!';b.onclick=()=>{if(left>0){starCount++;document.getElementById('starScore').textContent='Score: '+starCount}};starTimer=setInterval(()=>{left--;if(left<=0){clearInterval(starTimer);b.textContent='Play Again';b.onclick=startStarGame;document.getElementById('starResult').textContent='Time up! You caught '+starCount+' stars.'}},1000)}
-const memoryIcons=['🌙','🎁','⭐','🎆','🌙','🎁','⭐','🎆'];let memoryFirst=null,memoryLock=false,memoryPairs=0;function newMemoryGame(){const arr=[...memoryIcons].sort(()=>Math.random()-.5);memoryFirst=null;memoryLock=false;memoryPairs=0;document.getElementById('memoryResult').textContent='Find all 4 pairs';const board=document.getElementById('memoryBoard');board.innerHTML='';arr.forEach((v,i)=>{const btn=document.createElement('button');btn.className='memory-tile';btn.textContent='?';btn.dataset.value=v;btn.dataset.index=i;btn.onclick=()=>{if(memoryLock||btn.textContent!=='?')return;btn.textContent=v;if(!memoryFirst){memoryFirst=btn;return}if(memoryFirst.dataset.value===v){memoryPairs++;memoryFirst.disabled=true;btn.disabled=true;memoryFirst=null;if(memoryPairs===4)document.getElementById('memoryResult').textContent='🎉 Excellent! All pairs matched.'}else{memoryLock=true;const prev=memoryFirst;memoryFirst=null;setTimeout(()=>{prev.textContent='?';btn.textContent='?';memoryLock=false},650)}};board.appendChild(btn)})}newMemoryGame();
-let secretNumber=Math.floor(Math.random()*20)+1;function guessNumber(){const v=Number(document.getElementById('guessInput').value);const out=document.getElementById('guessResult');if(!v||v<1||v>20){out.textContent='Enter a number from 1 to 20.';return}out.textContent=v===secretNumber?'🎉 Correct! You won!':v<secretNumber?'Too low — try higher.':'Too high — try lower.'}function resetGuess(){secretNumber=Math.floor(Math.random()*20)+1;document.getElementById('guessInput').value='';document.getElementById('guessResult').textContent='New number selected. Good luck!'}
-function makeWish(){const n=document.getElementById('personName').value.trim()||'Dear Friend';document.getElementById('wishOutput').textContent='✨ '+n+'، آپ کو اور آپ کے گھر والوں کو نیا سال 2027 مبارک ہو! اللہ یہ سال خوشیوں، صحت، رزق اور بے شمار برکتوں والا بنائے۔ آمین۔';}
-function copyWish(){const t=document.getElementById('wishOutput').textContent||'Happy New Year 2027! May Allah bless you with peace, health and happiness. Ameen.';if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Greeting copied!'));else toast('Please select and copy your greeting.');}
-function shareWish(){const t=document.getElementById('wishOutput').textContent||'🎉 Happy New Year 2027! May Allah bless you with peace, health, happiness and success. Ameen. 🤲';window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');}
-function toast(t){const x=document.createElement('div');x.className='toast';x.textContent=t;document.body.appendChild(x);setTimeout(()=>x.remove(),2200)}
-function updateCountdown(){const target=new Date('2027-01-01T00:00:00+05:00').getTime(),d=Math.max(0,target-Date.now());document.getElementById('days').textContent=String(Math.floor(d/86400000)).padStart(2,'0');document.getElementById('hours').textContent=String(Math.floor(d%86400000/3600000)).padStart(2,'0');document.getElementById('mins').textContent=String(Math.floor(d%3600000/60000)).padStart(2,'0');document.getElementById('secs').textContent=String(Math.floor(d%60000/1000)).padStart(2,'0');}
-updateCountdown();setInterval(updateCountdown,1000);
-let raf=null,particles=[],ctx,canvas;
-function startFireworks(){canvas=document.getElementById('fireworks');ctx=canvas.getContext('2d');canvas.width=innerWidth;canvas.height=innerHeight;function burst(){const x=Math.random()*canvas.width,y=Math.random()*canvas.height*.65+30;for(let i=0;i<38;i++){const a=Math.PI*2*i/38,s=1+Math.random()*3;particles.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:65,color:['#f8e2a8','#d6ad60','#fff4cf','#b98539'][Math.floor(Math.random()*4)]})}}let last=0;function frame(t){if(t-last>850){burst();last=t}ctx.clearRect(0,0,canvas.width,canvas.height);particles=particles.filter(p=>p.life-->0);for(const p of particles){p.x+=p.vx;p.y+=p.vy;p.vy+=.018;ctx.globalAlpha=p.life/65;ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,2,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;raf=requestAnimationFrame(frame)}raf=requestAnimationFrame(frame)}
-function stopFireworks(){if(raf)cancelAnimationFrame(raf);if(ctx)ctx.clearRect(0,0,canvas.width,canvas.height);particles=[]}
-addEventListener('resize',()=>{if(canvas){canvas.width=innerWidth;canvas.height=innerHeight}});
+const petals = ["🌸", "🌺", "🌹", "💗", "✨"];
+
+for (let i = 0; i < 18; i++) {
+  const p = document.createElement("div");
+  p.className = "petal";
+  p.textContent = petals[i % petals.length];
+  p.style.left = Math.random() * 100 + "vw";
+  p.style.animationDuration = (6 + Math.random() * 8) + "s";
+  p.style.animationDelay = (Math.random() * 8) + "s";
+  p.style.fontSize = (14 + Math.random() * 15) + "px";
+  document.body.appendChild(p);
+}
 </script>
-</body></html>
+
+</body>
+</html>
